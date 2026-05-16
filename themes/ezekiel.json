@@ -1,0 +1,47 @@
+{
+  "name": "ezekiel",
+  "description": "Swiss editorial flat — remixed from ezekielaquino.com. Space Grotesk titles, warm paper, ochre accent, zero radius.",
+  "tailwind_config": {
+    "theme": {
+      "extend": {
+        "colors": {
+          "bg":          "#f5f2ee",
+          "bg-alt":      "#ede9e3",
+          "ink":         "#1a1a18",
+          "ink-soft":    "#5a5a56",
+          "ink-faint":   "#9a9a96",
+          "accent":      "#c8a86b",
+          "accent-dark": "#9a7f4a",
+          "rule":        "#d4cfc9"
+        },
+        "fontFamily": {
+          "heading": ["'Space Grotesk'", "'Helvetica Neue'", "Helvetica", "sans-serif"],
+          "body":    ["'Helvetica Neue'", "Helvetica", "Arial", "system-ui", "sans-serif"],
+          "mono":    ["'SF Mono'", "ui-monospace", "Menlo", "monospace"]
+        },
+        "maxWidth": {
+          "prose": "680px",
+          "wide":  "960px"
+        },
+        "borderRadius": {
+          "none":    "0px",
+          "DEFAULT": "0px"
+        }
+      }
+    }
+  },
+  "extra_css": "@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');\nbody { background-color: #f5f2ee; color: #1a1a18; }\na { color: #9a7f4a; text-decoration: none; border-bottom: 1px solid #c8a86b; }\na:hover { color: #1a1a18; border-color: #1a1a18; }\nhr { border: none; border-top: 1px solid #d4cfc9; margin: 2.5rem 0; }\ntable { width: 100%; border-collapse: collapse; font-size: 0.875rem; }\nth { text-align: left; font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 0.65rem; letter-spacing: 0.1em; text-transform: uppercase; color: #9a9a96; border-bottom: 1px solid #d4cfc9; padding: 0.25rem 0.5rem 0.5rem 0; }\ntd { padding: 0.5rem 0.5rem 0.5rem 0; border-bottom: 1px solid #ede9e3; vertical-align: top; }\ncode { font-family: 'SF Mono', ui-monospace, Menlo, monospace; font-size: 0.8rem; background: #ede9e3; padding: 0.15em 0.35em; }\npre { background: #ede9e3; padding: 1.25rem; overflow-x: auto; font-size: 0.8rem; }\nblockquote { border-left: 2px solid #c8a86b; padding-left: 1.25rem; color: #5a5a56; margin-left: 0; font-style: italic; }\nul li::marker { color: #c8a86b; }\n.diagram-card { border: 1px solid #d4cfc9; padding: 1.5rem; margin: 1.5rem 0; background: #fff; overflow-x: auto; }\n.diagram-card svg { max-width: 100%; height: auto; }\n.diagram-title { font-family: 'Space Grotesk', sans-serif; font-size: 0.625rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: #9a9a96; margin-bottom: 1rem; }",
+  "html_template": "ezekiel",
+  "dark": {
+    "colors": {
+      "bg":          "#1a1a18",
+      "bg-alt":      "#252520",
+      "ink":         "#f0ede8",
+      "ink-soft":    "#b0ada8",
+      "ink-faint":   "#706e6a",
+      "accent":      "#d4b87a",
+      "accent-dark": "#c8a86b",
+      "rule":        "#3a3a36"
+    }
+  }
+}

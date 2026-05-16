@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "html-gen"
+version = "0.1.0"
+description = "Standalone HTML renderer with swappable Tailwind themes, dark mode, and Mermaid diagram support"
+requires-python = ">=3.11"
+dependencies = ["markdown>=3.5"]
+
+[project.scripts]
+html-gen = "html_gen:main"
+
+[tool.setuptools]
+py-modules = ["html_gen"]

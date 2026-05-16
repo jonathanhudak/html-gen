@@ -1,0 +1,48 @@
+{
+  "name": "default",
+  "description": "Clean serif — warm parchment, Georgia headings, comfortable reading width.",
+  "tailwind_config": {
+    "theme": {
+      "extend": {
+        "colors": {
+          "bg":       "#fafaf6",
+          "bg-alt":   "#f0eee6",
+          "ink":      "#1a1a1a",
+          "ink-soft": "#555555",
+          "ink-faint":"#888888",
+          "accent":   "#3b6ea5",
+          "accent-dark": "#2a5080",
+          "rule":     "#dddddd"
+        },
+        "fontFamily": {
+          "heading": ["Georgia", "'Times New Roman'", "serif"],
+          "body":    ["-apple-system", "BlinkMacSystemFont", "'Segoe UI'", "system-ui", "sans-serif"],
+          "mono":    ["ui-monospace", "'SF Mono'", "Menlo", "monospace"]
+        },
+        "maxWidth": {
+          "prose": "720px",
+          "wide":  "1000px"
+        },
+        "borderRadius": {
+          "DEFAULT": "3px",
+          "sm": "2px",
+          "md": "4px"
+        }
+      }
+    }
+  },
+  "extra_css": "\n    body { background-color: #fafaf6; color: #1a1a1a; }\n    h1, h2, h3 { font-family: Georgia, serif; font-weight: 400; }\n    a { color: #2a5080; }\n    hr { border: none; border-top: 1px solid #ddd; margin: 2rem 0; }\n    table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }\n    th { text-align: left; font-weight: 600; border-bottom: 2px solid #ddd; padding: 0.5rem; }\n    td { padding: 0.5rem; border-bottom: 1px solid #eee; vertical-align: top; }\n    code { font-family: ui-monospace, monospace; font-size: 0.875rem; background: #f0eee6; padding: 0.1em 0.35em; border-radius: 3px; }\n    pre { background: #f0eee6; padding: 1rem; overflow-x: auto; border-radius: 4px; font-size: 0.875rem; }\n    blockquote { border-left: 3px solid #aaa; padding-left: 1rem; color: #555; margin-left: 0; }\n    .diagram-card { border: 1px solid #ddd; border-radius: 4px; padding: 1.5rem; margin: 1.5rem 0; background: #fff; }\n    .diagram-title { font-size: 0.8rem; font-weight: 600; color: #888; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 1rem; }\n  ",
+  "html_template": "default",
+  "dark": {
+    "colors": {
+      "bg":          "#1c1c1e",
+      "bg-alt":      "#2c2c2e",
+      "ink":         "#f2f2f7",
+      "ink-soft":    "#aeaeb2",
+      "ink-faint":   "#636366",
+      "accent":      "#5e9cd4",
+      "accent-dark": "#4a87c0",
+      "rule":        "#3a3a3c"
+    }
+  }
+}

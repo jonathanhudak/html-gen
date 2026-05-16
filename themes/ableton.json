@@ -1,0 +1,47 @@
+{
+  "name": "ableton",
+  "description": "Electric minimal — remixed from ableton.com. Jost geometric headers, pure blue accent, pure black on white, zero radius.",
+  "tailwind_config": {
+    "theme": {
+      "extend": {
+        "colors": {
+          "bg":          "#f3f3f3",
+          "bg-alt":      "#eeeeee",
+          "ink":         "#000000",
+          "ink-soft":    "#444444",
+          "ink-faint":   "#888888",
+          "accent":      "#c800ff",
+          "accent-dark": "#a000cc",
+          "rule":        "#cccccc"
+        },
+        "fontFamily": {
+          "heading": ["'Jost'", "'Futura PT'", "'Helvetica Neue'", "Helvetica", "sans-serif"],
+          "body":    ["'Jost'", "'Helvetica Neue'", "Helvetica", "Arial", "sans-serif"],
+          "mono":    ["'SF Mono'", "ui-monospace", "Menlo", "monospace"]
+        },
+        "maxWidth": {
+          "prose": "720px",
+          "wide":  "1200px"
+        },
+        "borderRadius": {
+          "none":    "0px",
+          "DEFAULT": "0px"
+        }
+      }
+    }
+  },
+  "extra_css": "@import url('https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700;900&display=swap');\nbody { background-color: #f3f3f3; color: #000000; }\na { color: #c800ff; text-decoration: none; border-bottom: 1px solid #c800ff; }\na:hover { color: #a000cc; border-color: #a000cc; }\nhr { border: none; border-top: 2px solid #000000; margin: 2.5rem 0; }\ntable { width: 100%; border-collapse: collapse; }\nth { text-align: left; font-family: 'Jost', sans-serif; font-weight: 700; font-size: 0.625rem; letter-spacing: 0.15em; text-transform: uppercase; color: #888888; border-bottom: 2px solid #000000; padding: 0.5rem 0.5rem 0.5rem 0; }\ntd { padding: 0.5rem 0.5rem 0.5rem 0; border-bottom: 1px solid #eeeeee; vertical-align: top; }\ncode { font-family: 'SF Mono', ui-monospace, Menlo, monospace; font-size: 0.8rem; background: #eeeeee; padding: 0.15em 0.4em; }\npre { background: #eeeeee; padding: 1.25rem; overflow-x: auto; font-size: 0.8rem; }\nblockquote { border-left: 4px solid #c800ff; padding-left: 1.25rem; color: #444444; margin-left: 0; font-style: normal; font-weight: 500; }\nul li::marker { color: #c800ff; }\n.diagram-card { border: 2px solid #000000; padding: 1.5rem; margin: 1.5rem 0; background: #ffffff; overflow-x: auto; }\n.diagram-card svg { max-width: 100%; height: auto; }\n.diagram-title { font-family: 'Jost', sans-serif; font-size: 0.625rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: #888888; margin-bottom: 1rem; }",
+  "html_template": "ableton",
+  "dark": {
+    "colors": {
+      "bg":          "#000000",
+      "bg-alt":      "#111111",
+      "ink":         "#ffffff",
+      "ink-soft":    "#cccccc",
+      "ink-faint":   "#888888",
+      "accent":      "#e055ff",
+      "accent-dark": "#cc33ee",
+      "rule":        "#333333"
+    }
+  }
+}
